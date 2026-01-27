@@ -1,12 +1,16 @@
 {
   "name": "backend",
   "version": "1.0.0",
-  "description": "",
+  "description": "BloggyAI Backend API",
   "license": "ISC",
   "author": "",
   "main": "server.js",
   "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
   "scripts": {
+    "build": "npm install",
     "server": "nodemon server.js",
     "start": "node server.js"
   },
